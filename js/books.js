@@ -30,7 +30,7 @@ window.BOOKS = [
   },
   {
     title: "The Cellar",
-    description: "A short story of a nightmare.",
+    description: "A psychological and creature horror short story about a homeowner who discovers a mysterious, sealed cellar during a house renovation.",
     symbol: "☠",
     status: "Draft 1",
     url: "https://docs.google.com/document/d/1wlM3AhFVM31grFBqaHX7uMIOD4agPmzom9QDKP2KRj4/edit?usp=sharing"
